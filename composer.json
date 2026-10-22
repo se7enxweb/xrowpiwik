@@ -1,19 +1,46 @@
 {
-    "name": "xrow/xrowpiwik-ls",
-    "description": "Integration eZ Publish and piwik. An alternative to eZOdoscope. Compliant with european privacy laws.",
+    "name": "se7enxweb/xrowpiwik",
+    "description": "Piwik (Matomo) web analytics for Exponential: a tracking script delivered through ezjscore, an optional ClickHeat click tracker and an admin tab that shows your Piwik dashboard.",
     "type": "ezpublish-legacy-extension",
-    "license": "GPL-2.0",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy",
+        "piwik",
+        "matomo",
+        "analytics",
+        "web-analytics",
+        "statistics",
+        "clickheat",
+        "privacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/xrowpiwik",
+    "license": "GPL-2.0-only",
     "authors": [
         {
             "name": "xrow GmbH",
-            "homepage": "http://www.xrow.com"
+            "homepage": "https://www.xrow.com",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "email": "info@se7enx.com",
+            "homepage": "https://se7enx.com",
+            "role": "Maintainer"
         }
     ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/xrowpiwik/issues",
+        "source": "https://github.com/se7enxweb/xrowpiwik"
+    },
     "minimum-stability": "dev",
+    "prefer-stable": true,
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "php": ">=8.0",
+        "se7enxweb/ezpublish-legacy-installer": "^2.0"
     },
     "extra": {
-        "ezpublish-legacy-extension-name": "xrowpiwik"
+        "ezpublish-legacy-extension-name": "xrowpiwik",
+        "installer-name": "xrowpiwik"
     }
 }
