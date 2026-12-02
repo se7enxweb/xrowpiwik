@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/xrowpiwik",
     "description": "Piwik (Matomo) web analytics for Exponential: a tracking script delivered through ezjscore, an optional ClickHeat click tracker and an admin tab that shows your Piwik dashboard.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential-extension",
@@ -37,9 +37,10 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.0",
-        "se7enxweb/ezpublish-legacy-installer": "^2.0"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "xrowpiwik",
         "ezpublish-legacy-extension-name": "xrowpiwik",
         "installer-name": "xrowpiwik"
     }
