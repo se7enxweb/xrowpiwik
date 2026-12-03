@@ -416,3 +416,5 @@ BSD-3-Clause license, as its header states.
   Exponential grew out of, by xrow GmbH (with code from Vincentz Network), and maintained by
   xrow GmbH until 2017 (releases up to 1.3.5).
 - Maintained by [7x](https://se7enx.com) for Exponential, starting with 1.3.6.
+
+**Official status:** Officially Approved for Exponential 6.
